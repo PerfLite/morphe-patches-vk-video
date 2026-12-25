@@ -33,7 +33,9 @@ jobs:
         env:
           GITHUB_ACTOR: ${{ github.actor }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: ./gradlew :patches:buildAndroid
+        run: |
+          chmod +x gradlew
+          ./gradlew :patches:buildAndroid
 
       - name: Generate changelog from CHANGELOG.md
         if: startsWith(github.ref, 'refs/tags/v')
