@@ -11,6 +11,7 @@ import app.morphe.patches.vkvideo.ad.videoAdsPatch
 import app.morphe.patches.vkvideo.ad.videoBannerAdsPatch
 import app.morphe.patches.vkvideo.layout.blurDownscalePatch
 import app.morphe.patches.vkvideo.layout.disableModalBlurPatch
+import app.morphe.patches.vkvideo.layout.disableSplashPatch
 import app.morphe.patches.vkvideo.video.videoQualityPatch
 import app.morphe.patches.vkvideo.misc.cloneAppPatch
 import app.morphe.patches.vkvideo.misc.iconColorPatch
@@ -98,6 +99,7 @@ fun main(args: Array<String>) {
             videoQualityPatch,
             disableModalBlurPatch,
             blurDownscalePatch,
+            disableSplashPatch,
             securityPatch,
             telemetryPatch,
             vpnDetectionPatch,

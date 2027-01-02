@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.2.2] - 2027-01-02
+
+### Нововведения
+- **Disable splash animation & vibration:** Новый патч (выключен по умолчанию) для ускорения запуска: обнуляет задержки сплэш-экрана (`minDurationMillis`, `maxDurationMillis`, `maxSystemSplashScreenDurationMillis`), отключает стартовую вибрацию (`HapticType.NONE`) и нейтрализует запуск ExoPlayer для видеосплэша `lego_splash_screen_460_30fps.mp4`.
+
 ## [1.2.1] - 2027-01-02
 
 ### Нововведения
